@@ -421,5 +421,11 @@
 	"Loading today\\s weather...": "Loading today\\s weather...",
 	"task_nutmeg_ harvesting_desc": "task_nutmeg_ harvesting_desc",
 	"crop_rice_paddy_name": "crop_rice_paddy_name",
-	"crop_sree_vijaya_h_226_variety": "crop_sree_vijaya_h_226_variety"
+	"crop_sree_vijaya_h_226_variety": "crop_sree_vijaya_h_226_variety",
+	"speakInsteadButton": "🎙️ बोलकर दर्ज करें",
+	"listening": "सुन रहे हैं...",
+	"speaking": "बोल रहे हैं...",
+	"playAudio": "ऑडियो चलाएं",
+	"pauseAudio": "ऑडियो रोकें",
+	"stopAudio": "ऑडियो बंद करें"
 }
